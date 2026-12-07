@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+*.pyc
+02-python-eda/data/raw/
+03-etl-pipeline/data/
+bin/
+obj/
+.vs/
+.DS_Store
+Thumbs.db
